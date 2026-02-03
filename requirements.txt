@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pandas
+numpy
+pdfplumber
+
+langchain==0.1.16
+openai>=1.10.0
+
+faiss-cpu
+python-multipart

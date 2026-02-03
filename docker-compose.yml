@@ -1,0 +1,12 @@
+services:
+  api:
+    build: .
+    container_name: ai_document_api
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - .:/app
+      - ./embeddings:/app/embeddings
+    restart: always
