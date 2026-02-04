@@ -113,3 +113,4 @@ POST /api/v1/documents/upload
 * Embeddings are stored in vector DB
 
 ---
+Final requirements
