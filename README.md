@@ -1,7 +1,7 @@
 # 📄 AI Document Intelligence API
 
 A scalable, async **AI-powered document processing and question-answering system** built with **FastAPI**, **Python**, and **LLM frameworks**.
-This service allows users to upload structured and unstructured documents, perform semantic search, and ask natural language questions using embeddings and vector databases.
+This service allows users to upload structured and unstructured documents, perform semantic search, and ask natural language questions using embeddings and vector databases..
 
 ---
 
